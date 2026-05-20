@@ -94,7 +94,7 @@ export function Footer() {
               <li className="flex items-start gap-3">
                 <MapPin className="w-5 h-5 mt-0.5 opacity-70 flex-shrink-0" />
                 <span className="text-sm opacity-70">
-                  C301, Sector C, Bldg. No.3, Shreeji Park Thakur Complex, Kandivali (East), Mumbai 400101
+                  C301 Avon plaza co op housing soc, Bldg no 1, Shreeji park, Thakur complex, Kandivali East
                 </span>
               </li>
             </ul>

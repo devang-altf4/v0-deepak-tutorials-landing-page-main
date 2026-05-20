@@ -5,7 +5,7 @@ import { MapPin, Phone, Clock, MessageCircle } from 'lucide-react';
 import Link from 'next/link';
 
 const address =
-  'C301, Sector C, Bldg. No.3, Shreeji Park Thakur Complex, Kandivali (East), Mumbai 400101';
+  'C301 Avon plaza co op housing soc, Bldg no 1, Shreeji park, Thakur complex, Kandivali East';
 const encodedAddress = encodeURIComponent(address);
 const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodedAddress}`;
 const mapsEmbedUrl = `https://www.google.com/maps?q=${encodedAddress}&output=embed`;
